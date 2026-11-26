@@ -39,13 +39,13 @@
 
           <div class="field-group" *ngIf="usesCpf">
             <label for="profileCpf">CPF</label>
-            <input id="profileCpf" type="text" inputmode="numeric" [ngModel]="cpfInput" (ngModelChange)="updateCpf($event)" name="cpf" placeholder="000.000.000-00" pattern="^[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}$" #cpfControl="ngModel">
+            <input autocomplete="off" id="profileCpf" type="text" inputmode="numeric" [ngModel]="cpfInput" (ngModelChange)="updateCpf($event)" name="cpf" placeholder="000.000.000-00" pattern="^[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}$" #cpfControl="ngModel">
             <span class="field-error" *ngIf="cpfControl.errors && cpfControl.touched">Informe os 11 dígitos do CPF.</span>
           </div>
 
           <div class="field-group" *ngIf="!usesCpf">
             <label for="profileCnpj">CNPJ</label>
-            <input id="profileCnpj" type="text" inputmode="numeric" [ngModel]="cnpjInput" (ngModelChange)="updateCnpj($event)" name="cnpj" placeholder="00.000.000/0000-00" pattern="^[0-9]{2}\.[0-9]{3}\.[0-9]{3}/[0-9]{4}-[0-9]{2}$" #cnpjControl="ngModel">
+            <input autocomplete="off" id="profileCnpj" type="text" inputmode="numeric" [ngModel]="cnpjInput" (ngModelChange)="updateCnpj($event)" name="cnpj" placeholder="00.000.000/0000-00" pattern="^[0-9]{2}\.[0-9]{3}\.[0-9]{3}/[0-9]{4}-[0-9]{2}$" #cnpjControl="ngModel">
             <span class="field-error" *ngIf="cnpjControl.errors && cnpjControl.touched">Informe os 14 dígitos do CNPJ.</span>
           </div>
 
@@ -97,11 +97,11 @@
           <p>Links opcionais para clientes conhecerem melhor seu trabalho.</p>
         </div>
         <div class="form-grid">
-          <div class="field-group"><label for="socialInstagram">Instagram</label><input id="socialInstagram" type="text" placeholder="Nome de usuário" name="instagram" [(ngModel)]="usuario.instagram"></div>
-          <div class="field-group"><label for="socialFacebook">Facebook</label><input id="socialFacebook" type="text" placeholder="Link do perfil" name="facebook" [(ngModel)]="usuario.facebook"></div>
-          <div class="field-group"><label for="socialTwitter">X / Twitter</label><input id="socialTwitter" type="text" placeholder="Nome de usuário" name="twitter" [(ngModel)]="usuario.twitter"></div>
-          <div class="field-group"><label for="socialLinkedin">LinkedIn</label><input id="socialLinkedin" type="text" placeholder="Link do perfil" name="linkedIn" [(ngModel)]="usuario.linkedIn"></div>
-          <div class="field-group field-group-full"><label for="socialSite">Site</label><input id="socialSite" type="url" placeholder="https://seusite.com.br" name="site" [(ngModel)]="usuario.site"></div>
+          <div class="field-group"><label for="socialInstagram">Instagram</label><input autocomplete="off" autocapitalize="none" spellcheck="false" id="socialInstagram" type="text" placeholder="Nome de usuário" name="instagram" [(ngModel)]="usuario.instagram"></div>
+          <div class="field-group"><label for="socialFacebook">Facebook</label><input inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" id="socialFacebook" type="text" placeholder="Link do perfil" name="facebook" [(ngModel)]="usuario.facebook"></div>
+          <div class="field-group"><label for="socialTwitter">X / Twitter</label><input autocomplete="off" autocapitalize="none" spellcheck="false" id="socialTwitter" type="text" placeholder="Nome de usuário" name="twitter" [(ngModel)]="usuario.twitter"></div>
+          <div class="field-group"><label for="socialLinkedin">LinkedIn</label><input inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" id="socialLinkedin" type="text" placeholder="Link do perfil" name="linkedIn" [(ngModel)]="usuario.linkedIn"></div>
+          <div class="field-group field-group-full"><label for="socialSite">Site</label><input autocomplete="url" autocapitalize="none" spellcheck="false" id="socialSite" type="url" placeholder="https://seusite.com.br" name="site" [(ngModel)]="usuario.site"></div>
         </div>
         <div class="form-actions"><button class="button-primary" type="submit" [disabled]="!socialForm.valid || isSavingProfile">{{ isSavingProfile ? 'Salvando...' : 'Salvar redes sociais' }}</button></div>
       </form>

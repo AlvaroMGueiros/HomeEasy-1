@@ -28,11 +28,11 @@
       <form class="homeSearch" (ngSubmit)="search()" role="search">
         <label class="cityField">
           <span class="fieldLabel">Cidade</span>
-          <span class="fieldControl"><app-page-icon name="location"></app-page-icon><input name="citySearch" [(ngModel)]="citySearch" maxlength="100" placeholder="Sua cidade"></span>
+          <span class="fieldControl"><app-page-icon name="location"></app-page-icon><input autocomplete="address-level2" name="citySearch" [(ngModel)]="citySearch" maxlength="100" placeholder="Sua cidade"></span>
         </label>
         <label class="serviceField">
           <span class="fieldLabel">Serviço</span>
-          <input name="serviceSearch" [(ngModel)]="serviceSearch" type="search" maxlength="100" placeholder="Eletricista, diarista, encanador…">
+          <input autocomplete="off" name="serviceSearch" [(ngModel)]="serviceSearch" type="search" maxlength="100" placeholder="Eletricista, diarista, encanador…">
         </label>
         <button class="searchButton" type="submit" aria-label="Buscar profissionais">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"></circle><path d="m16 16 5 5"></path></svg>

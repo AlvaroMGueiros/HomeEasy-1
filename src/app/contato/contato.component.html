@@ -7,9 +7,9 @@
     <div class="content-grid">
       <form class="surface-card form-stack" #contactForm="ngForm" (ngSubmit)="sendMessage(contactForm)">
         <div class="form-grid">
-          <div class="field-group"><label for="contactName">Nome</label><input id="contactName" type="text" placeholder="Seu nome" [(ngModel)]="mensagem.nome" name="nome" required></div>
-          <div class="field-group"><label for="contactPhone">Telefone</label><input id="contactPhone" type="tel" placeholder="(00) 00000-0000" [(ngModel)]="mensagem.telefone" name="telefone" required pattern="^[0-9]{9,11}$" #rateInput1="ngModel"><span class="field-error" *ngIf="rateInput1.errors && rateInput1.touched">Informe um telefone válido.</span></div>
-          <div class="field-group"><label for="contactEmail">E-mail</label><input id="contactEmail" type="email" placeholder="voce@exemplo.com" [(ngModel)]="mensagem.email" name="email" required email></div>
+          <div class="field-group"><label for="contactName">Nome</label><input autocomplete="name" id="contactName" type="text" placeholder="Seu nome" [(ngModel)]="mensagem.nome" name="nome" required></div>
+          <div class="field-group"><label for="contactPhone">Telefone</label><input autocomplete="tel" id="contactPhone" type="tel" placeholder="(00) 00000-0000" [(ngModel)]="mensagem.telefone" name="telefone" required pattern="^[0-9]{9,11}$" #rateInput1="ngModel"><span class="field-error" *ngIf="rateInput1.errors && rateInput1.touched">Informe um telefone válido.</span></div>
+          <div class="field-group"><label for="contactEmail">E-mail</label><input autocomplete="email" spellcheck="false" id="contactEmail" type="email" placeholder="voce@exemplo.com" [(ngModel)]="mensagem.email" name="email" required email></div>
           <div class="field-group"><label for="contactSubject">Assunto</label><input id="contactSubject" type="text" placeholder="Como podemos ajudar?" [(ngModel)]="mensagem.assunto" name="assunto" required></div>
           <div class="field-group field-group-full"><label for="contactMessage">Mensagem</label><textarea id="contactMessage" rows="5" placeholder="Conte os detalhes da sua dúvida" [(ngModel)]="mensagem.mensagem" name="mensagem" required minlength="5" maxlength="5000" aria-describedby="contactMessageHelp"></textarea><app-character-count [value]="mensagem.mensagem" [minimum]="5" [maximum]="5000" hintId="contactMessageHelp"></app-character-count></div>
         </div>

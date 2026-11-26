@@ -55,8 +55,8 @@
         <details class="filterGroup" open>
           <summary>Preço<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 15 6-6 6 6"></path></svg></summary>
           <div class="priceRow">
-            <label><span>Mínimo</span><input id="minimumPrice" name="minimumPrice" type="number" min="0" [(ngModel)]="minimumPrice" (ngModelChange)="onFilterChange()" placeholder="R$ 0"></label>
-            <label><span>Máximo</span><input id="maximumPrice" name="maximumPrice" type="number" min="0" [(ngModel)]="maximumPrice" (ngModelChange)="onFilterChange()" placeholder="Sem limite"></label>
+            <label><span>Mínimo</span><input inputmode="decimal" id="minimumPrice" name="minimumPrice" type="number" min="0" [(ngModel)]="minimumPrice" (ngModelChange)="onFilterChange()" placeholder="R$ 0"></label>
+            <label><span>Máximo</span><input inputmode="decimal" id="maximumPrice" name="maximumPrice" type="number" min="0" [(ngModel)]="maximumPrice" (ngModelChange)="onFilterChange()" placeholder="Sem limite"></label>
           </div>
           <p class="field-error" *ngIf="hasInvalidPriceRange">O preço mínimo deve ser menor ou igual ao máximo.</p>
         </details>

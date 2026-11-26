@@ -100,8 +100,8 @@
 
 <ng-template #filterForm>
   <form class="filterForm" (ngSubmit)="load()">
-    <label>Buscar<input name="highlightSearch" [(ngModel)]="filters.search" type="search" placeholder="Serviço ou profissional"></label>
-    <div class="locationFields"><label>Cidade<input name="highlightCity" [(ngModel)]="filters.city" maxlength="100"></label><label>UF<input name="highlightState" [(ngModel)]="filters.state" maxlength="2"></label></div>
+    <label>Buscar<input autocomplete="off" name="highlightSearch" [(ngModel)]="filters.search" type="search" placeholder="Serviço ou profissional"></label>
+    <div class="locationFields"><label>Cidade<input autocomplete="address-level2" name="highlightCity" [(ngModel)]="filters.city" maxlength="100"></label><label>UF<input autocomplete="address-level1" name="highlightState" [(ngModel)]="filters.state" maxlength="2"></label></div>
     <label>Serviço<select name="highlightService" [(ngModel)]="filters.serviceId"><option value="">Todos os serviços</option><option *ngFor="let service of services" [value]="service.id">{{ service.nome }}</option></select></label>
     <button class="button-secondary" [disabled]="isLoading">Aplicar filtros</button>
   </form>

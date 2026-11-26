@@ -193,3 +193,8 @@
 .topbar-search input { min-height: 42px !important; font-size: .9375rem; }
 .notification-link { border-radius: 50%; }
 .topbar-cta { border-radius: 999px !important; padding-inline: 20px !important; font-weight: 700 !important; }
+
+/* Telas de toque: área mínima de 44px nos itens da sidebar */
+@media (pointer: coarse) {
+  .sidebar-navigation > a, .sidebar-help, .sidebar-group > summary { min-height: 44px; }
+}
