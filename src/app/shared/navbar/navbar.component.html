@@ -1,4 +1,4 @@
-<header class="app-navbar" *ngIf="!authenticated">
+<header class="app-navbar" appLiquidGlass glassEdges="bottom" *ngIf="!authenticated">
   <a class="navbar-brand" [routerLink]="authenticated ? '/feed' : '/home'" (click)="closeMenu()" [attr.aria-label]="authenticated ? 'HomeEasy - Feed de serviços' : 'HomeEasy - Início'">
     <span class="brand-logo-frame" aria-hidden="true"><img class="brand-logo" src="assets/brand/homeeasy-symbol.svg" alt=""></span>
     <span class="brand-name">HomeEasy</span>
@@ -20,7 +20,7 @@
     <a routerLink="/profissional" routerLinkActive="active" (click)="closeMenu()">Para profissionais</a>
     <span class="navbar-auth">
       <a class="navbar-login" href="/login" (click)="openAuth($event, 'login')">Entrar</a>
-      <a class="navbar-action" href="/login?mode=register" (click)="openAuth($event, 'register')">Criar conta</a>
+      <a class="navbar-action" appGlassSwell href="/login?mode=register" (click)="openAuth($event, 'register')">Criar conta</a>
     </span>
   </nav>
 
@@ -28,7 +28,7 @@
 
 <app-role-choice-modal *ngIf="roleModalOpen" (choose)="chooseRole($event)" (dismiss)="roleModalOpen = false"></app-role-choice-modal>
 
-<header class="app-navbar account-navbar" *ngIf="authenticated">
+<header class="app-navbar account-navbar" appLiquidGlass glassEdges="bottom" *ngIf="authenticated">
   <button class="authenticated-menu-toggle" type="button" (click)="toggleSidebar($event)" [attr.aria-expanded]="sidebarOpen" aria-controls="accountNavigation" [attr.aria-label]="sidebarOpen ? 'Fechar menu' : 'Abrir menu'">
     <span></span><span></span><span></span>
   </button>
@@ -41,8 +41,8 @@
     <input id="navigationSearch" name="navigationSearch" type="search" [(ngModel)]="searchQuery" placeholder="Buscar serviços" maxlength="120" autocomplete="off">
   </form>
   <div class="account-actions">
-    <a class="notification-link messages-link" routerLink="/conversas" routerLinkActive="active" aria-label="Mensagens" title="Mensagens"><app-page-icon name="message"></app-page-icon></a>
-    <button class="notification-link" type="button" (click)="toggleNotificationMenu($event)" [attr.aria-expanded]="notificationMenuOpen" aria-controls="notificationMenu" [attr.aria-label]="notificationAriaLabel" title="Notificações">
+    <a class="notification-link messages-link" appGlassSwell routerLink="/conversas" routerLinkActive="active" aria-label="Mensagens" title="Mensagens"><app-page-icon name="message"></app-page-icon></a>
+    <button class="notification-link" appGlassSwell type="button" (click)="toggleNotificationMenu($event)" [attr.aria-expanded]="notificationMenuOpen" aria-controls="notificationMenu" [attr.aria-label]="notificationAriaLabel" title="Notificações">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg>
       <span class="notification-badge" *ngIf="notificationCount > 0" aria-hidden="true">{{ notificationBadgeLabel }}</span>
     </button>
@@ -74,7 +74,7 @@
 
       <a class="notification-menu-footer" routerLink="/notificacoes" (click)="closeNotificationMenu()">Ver todas</a>
     </section>
-    <a class="button-primary topbar-cta" routerLink="/feed">Pedir orçamento</a>
+    <a class="button-primary topbar-cta" appGlassSwell routerLink="/feed">Pedir orçamento</a>
 
     <button class="topbar-account" type="button" (click)="toggleProfileMenu($event)" [attr.aria-expanded]="profileMenuOpen" aria-controls="profileMenu" aria-label="Abrir opções da conta">
       <img *ngIf="user && user.foto" [src]="user.foto" [alt]="user.nome" (error)="hideUnavailableUserPhoto()">

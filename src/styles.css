@@ -815,3 +815,6 @@ select option { color: var(--color-text); background: var(--color-surface); }
 @media (pointer: coarse) {
   .button-primary, .button-secondary, .button-danger, .button-quiet { min-height: 44px; }
 }
+
+/* Liquid glass (shared/liquid-glass): brilho fino no aro de cima e de baixo */
+.liquid-glass { box-shadow: inset 0 1px 0 rgb(255 255 255 / .8), inset 0 -1px 0 rgb(255 255 255 / .45); }

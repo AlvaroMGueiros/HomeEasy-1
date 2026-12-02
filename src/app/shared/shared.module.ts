@@ -20,6 +20,8 @@ import { LoadingStateComponent } from './loading-state/loading-state.component';
 import { BackLinkComponent } from './back-link/back-link.component';
 import { DialogComponent } from './dialog/dialog.component';
 import { RequestAttachmentGalleryComponent } from './request-attachment-gallery/request-attachment-gallery.component';
+import { LiquidGlassDirective } from './liquid-glass/liquid-glass.directive';
+import { GlassSwellDirective } from './liquid-glass/glass-swell.directive';
 
 @NgModule({
   imports: [
@@ -27,7 +29,7 @@ import { RequestAttachmentGalleryComponent } from './request-attachment-gallery/
     FormsModule,
     RouterModule
   ],
-  declarations: [PageIconComponent, CharacterCountComponent, ArrowIconComponent, NavbarComponent, ServiceIconComponent, ActionFeedbackComponent, LoadingStateComponent, BackLinkComponent, DialogComponent, RequestAttachmentGalleryComponent, ProfessionalPresentationComponent, CommunityRulesGateComponent, UserSafetyActionsComponent, AvailabilityCalendarComponent, SiteFooterComponent, RoleChoiceModalComponent, SelectMenuComponent],
-  exports: [PageIconComponent, CharacterCountComponent, ArrowIconComponent, NavbarComponent, ServiceIconComponent, ActionFeedbackComponent, LoadingStateComponent, BackLinkComponent, DialogComponent, RequestAttachmentGalleryComponent, ProfessionalPresentationComponent, CommunityRulesGateComponent, UserSafetyActionsComponent, AvailabilityCalendarComponent, SiteFooterComponent, RoleChoiceModalComponent, SelectMenuComponent]
+  declarations: [PageIconComponent, CharacterCountComponent, ArrowIconComponent, NavbarComponent, ServiceIconComponent, ActionFeedbackComponent, LoadingStateComponent, BackLinkComponent, DialogComponent, RequestAttachmentGalleryComponent, ProfessionalPresentationComponent, CommunityRulesGateComponent, UserSafetyActionsComponent, AvailabilityCalendarComponent, SiteFooterComponent, RoleChoiceModalComponent, SelectMenuComponent, LiquidGlassDirective, GlassSwellDirective],
+  exports: [PageIconComponent, CharacterCountComponent, ArrowIconComponent, NavbarComponent, ServiceIconComponent, ActionFeedbackComponent, LoadingStateComponent, BackLinkComponent, DialogComponent, RequestAttachmentGalleryComponent, ProfessionalPresentationComponent, CommunityRulesGateComponent, UserSafetyActionsComponent, AvailabilityCalendarComponent, SiteFooterComponent, RoleChoiceModalComponent, SelectMenuComponent, LiquidGlassDirective, GlassSwellDirective]
 })
 export class SharedModule {}

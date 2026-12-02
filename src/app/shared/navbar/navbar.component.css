@@ -198,3 +198,7 @@
 @media (pointer: coarse) {
   .sidebar-navigation > a, .sidebar-help, .sidebar-group > summary { min-height: 44px; }
 }
+
+/* Liquid glass: o aro de baixo dobra a página que rola por trás (ver shared/liquid-glass) */
+.app-navbar.liquid-glass { box-shadow: inset 0 1px 0 rgb(255 255 255 / .8), inset 0 -1px 0 rgb(255 255 255 / .55); }
+.app-navbar.liquid-glass-refracting { background: color-mix(in srgb, var(--color-surface) 70%, transparent); }
